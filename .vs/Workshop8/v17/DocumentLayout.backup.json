@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|c:\\users\\sambb\\documents\\courswork ad\\workshop8\\components\\layout\\productcard.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|solutionrelative:components\\layout\\productcard.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|c:\\users\\sambb\\documents\\courswork ad\\workshop8\\components\\layout\\productcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|solutionrelative:components\\layout\\productcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|c:\\users\\sambb\\documents\\courswork ad\\workshop8\\components\\pages\\products.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|solutionrelative:components\\pages\\products.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|c:\\users\\sambb\\documents\\courswork ad\\workshop8\\components\\pages\\foodmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|solutionrelative:components\\pages\\foodmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|c:\\users\\sambb\\documents\\courswork ad\\workshop8\\components\\pages\\itemcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|solutionrelative:components\\pages\\itemcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|c:\\users\\sambb\\documents\\courswork ad\\workshop8\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|c:\\users\\sambb\\documents\\courswork ad\\workshop8\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|solutionrelative:components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|c:\\users\\sambb\\documents\\courswork ad\\workshop8\\components\\pages\\calculator.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|solutionrelative:components\\pages\\calculator.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|c:\\users\\sambb\\documents\\courswork ad\\workshop8\\components\\pages\\itemcard.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|solutionrelative:components\\pages\\itemcard.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|c:\\users\\sambb\\documents\\courswork ad\\workshop8\\components\\layout\\productlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|solutionrelative:components\\layout\\productlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|c:\\users\\sambb\\documents\\courswork ad\\workshop8\\models\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C479EE3-F051-4906-9F34-B9EBEF83CA1E}|Workshop8.csproj|solutionrelative:models\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductCard.razor.css",
+              "DocumentMoniker": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Layout\\ProductCard.razor.css",
+              "RelativeDocumentMoniker": "Components\\Layout\\ProductCard.razor.css",
+              "ToolTip": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Layout\\ProductCard.razor.css",
+              "RelativeToolTip": "Components\\Layout\\ProductCard.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-15T06:16:24.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwCwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:00:21.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FoodMenu.razor",
+              "DocumentMoniker": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Pages\\FoodMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\FoodMenu.razor",
+              "ToolTip": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Pages\\FoodMenu.razor",
+              "RelativeToolTip": "Components\\Pages\\FoodMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T05:58:01.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ItemCard.razor.css",
+              "DocumentMoniker": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Pages\\ItemCard.razor.css",
+              "RelativeDocumentMoniker": "Components\\Pages\\ItemCard.razor.css",
+              "ToolTip": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Pages\\ItemCard.razor.css",
+              "RelativeToolTip": "Components\\Pages\\ItemCard.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-15T05:56:57.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Calculator.razor",
+              "DocumentMoniker": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Pages\\Calculator.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Calculator.razor",
+              "ToolTip": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Pages\\Calculator.razor",
+              "RelativeToolTip": "Components\\Pages\\Calculator.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T05:51:48.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ItemCard.razor",
+              "DocumentMoniker": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Pages\\ItemCard.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\ItemCard.razor",
+              "ToolTip": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Pages\\ItemCard.razor",
+              "RelativeToolTip": "Components\\Pages\\ItemCard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T05:35:45.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductLayout.razor",
+              "DocumentMoniker": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Layout\\ProductLayout.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\ProductLayout.razor",
+              "ToolTip": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Layout\\ProductLayout.razor",
+              "RelativeToolTip": "Components\\Layout\\ProductLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T05:33:44.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T05:31:21.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Products.razor",
+              "DocumentMoniker": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Pages\\Products.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Products.razor",
+              "ToolTip": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Pages\\Products.razor",
+              "RelativeToolTip": "Components\\Pages\\Products.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAACNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T05:34:21.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductCard.razor",
+              "DocumentMoniker": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Layout\\ProductCard.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\ProductCard.razor",
+              "ToolTip": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Components\\Layout\\ProductCard.razor",
+              "RelativeToolTip": "Components\\Layout\\ProductCard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T05:32:56.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Items.cs",
+              "DocumentMoniker": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Models\\Items.cs",
+              "RelativeDocumentMoniker": "Models\\Items.cs",
+              "ToolTip": "C:\\Users\\sambb\\Documents\\Courswork AD\\Workshop8\\Models\\Items.cs",
+              "RelativeToolTip": "Models\\Items.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:54:28.418Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

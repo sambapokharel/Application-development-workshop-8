@@ -1,0 +1,8 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\index.html
+C:\Users\sambb\Documents\Courswork AD\Workshop8\wwwroot\css\app.css
+C:\Users\sambb\Documents\Courswork AD\Workshop8\wwwroot\css\bootstrap\bootstrap.min.css
+C:\Users\sambb\Documents\Courswork AD\Workshop8\wwwroot\css\bootstrap\bootstrap.min.css.map
+C:\Users\sambb\Documents\Courswork AD\Workshop8\wwwroot\index.html
